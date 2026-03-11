@@ -4,6 +4,7 @@ import 'package:musium/presentation/login/view/login_screen.dart';
 import 'package:musium/presentation/signIn/view/signin_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
+import 'package:musium/presentation/folder/view/folder_screen.dart';
 import 'routenames.dart';
 
 class AppPages {
@@ -33,6 +34,11 @@ class AppPages {
     GetPage(
       name: AppRoutes.appnav,
       page: () => AppNavigator(),
+    ),
+
+    GetPage(
+      name: AppRoutes.folder,
+      page: () => FolderScreen(),
     ),
   ];
 }
