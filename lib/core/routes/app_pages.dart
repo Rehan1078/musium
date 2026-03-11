@@ -5,6 +5,8 @@ import 'package:musium/presentation/signIn/view/signin_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
 import 'package:musium/presentation/folder/view/folder_screen.dart';
+import 'package:musium/presentation/playlist/view/playlist_screen.dart';
+import 'package:musium/presentation/song/view/song_screen.dart';
 import 'routenames.dart';
 
 class AppPages {
@@ -39,6 +41,16 @@ class AppPages {
     GetPage(
       name: AppRoutes.folder,
       page: () => FolderScreen(),
+    ),
+
+    GetPage(
+      name: AppRoutes.playlist,
+      page: () => PlaylistScreen(),
+    ),
+
+    GetPage(
+      name: AppRoutes.song,
+      page: () => SongScreen(),
     ),
   ];
 }

@@ -7,4 +7,6 @@ class AppRoutes {
   static const String login = "/login";
   static const String appnav = "/appnav";
   static const String folder = "/folder";
+  static const String playlist = "/playlist";
+  static const String song = "/song";
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import '../../../../core/routes/routenames.dart';
 import '../../../../core/theme/colors/app_colors.dart';
 import '../../../../core/theme/text_styles/app_text_styles.dart';
 import '../../library/widgets/library_action_tile.dart';
@@ -64,6 +65,7 @@ class FolderScreen extends StatelessWidget {
                       onTap: () {},
                     ),
                     const SizedBox(height: 12),
+
                     Obx(() => ListView.builder(
                       shrinkWrap: true,
                       physics: const NeverScrollableScrollPhysics(),
@@ -74,9 +76,17 @@ class FolderScreen extends StatelessWidget {
                           title: playlist["name"]!,
                           subtitle: playlist["count"],
                           imagePath: playlist["image"],
+                          onTap: () {
+                            Get.toNamed(AppRoutes.playlist, arguments: {
+                              "name": playlist["name"],
+                              "subtitle": playlist["count"],
+                              "image": playlist["image"],
+                            });
+                          },
                         );
                       },
                     )),
+
                   ],
                 ),
               ),

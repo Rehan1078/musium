@@ -9,6 +9,7 @@ class LibraryItemTile extends StatelessWidget {
   final IconData? icon;
   final bool isCircular;
   final VoidCallback? onTap;
+  final Widget? trailing;
 
   const LibraryItemTile({
     super.key,
@@ -18,6 +19,7 @@ class LibraryItemTile extends StatelessWidget {
     this.icon,
     this.isCircular = false,
     this.onTap,
+    this.trailing,
   });
 
   @override
@@ -46,8 +48,10 @@ class LibraryItemTile extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
             )
           : null,
+      trailing: trailing,
     );
   }
+
 
   Widget _buildLeading() {
     if (imagePath != null) {
